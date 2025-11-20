@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Club América - Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light header">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="Home.html">Club América</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" aria-controls="navbarNav" 
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="Home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="History.html">History</a></li>
+          <li class="nav-item"><a class="nav-link" href="Gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4 flex-grow-1">
+    <div class="row">
+      
+      <div class="col-md-8 mb-4">
+        <h2>Welcome to Club América</h2>
+        <p>Las Águilas are Mexico’s most successful soccer team, with a rich history and passionate fans.</p>
+        <button class="btn btn-primary" onclick="location.href='History.html'">Learn More</button>
+      </div>
+
+      <div class="col-md-4">
+        <h3 class="mb-3">My Favorite Players</h3>
+        <div class="row row-cols-2 g-2 player-grid">
+          
+          <div class="col">
+            <div class="card player-card text-center">
+              <img src="Images/Cuauhtémoc Blanco.jpg" alt="Cuauhtémoc Blanco">
+              <div class="card-body p-2">
+                <h6 class="card-title mb-0">Cuauhtémoc Blanco</h6>
+                <small class="text-body-secondary">Forward</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card player-card text-center">
+              <img src="Images/Guillermo Ochoa.jpg" alt="Guillermo Ochoa">
+              <div class="card-body p-2">
+                <h6 class="card-title mb-0">Guillermo Ochoa</h6>
+                <small class="text-body-secondary">Goalkeeper</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card player-card text-center">
+              <img src="Images/Carlos Reinoso.jpg" alt="Carlos Reinoso">
+              <div class="card-body p-2">
+                <h6 class="card-title mb-0">Carlos Reinoso</h6>
+                <small class="text-body-secondary">Midfield</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card player-card text-center">
+              <img src="Images/Pável Pardo.jpg" alt="Pável Pardo">
+              <div class="card-body p-2">
+                <h6 class="card-title mb-0">Pável Pardo</h6>
+                <small class="text-body-secondary">Defender</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <footer class="footer text-center">
+    <p>&copy; 2025 Club América Fan Page</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

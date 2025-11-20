@@ -1,0 +1,57 @@
+/* General */
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header {
+  background-color: #FFD700; /* América yellow (gold) */
+  color: #002D62;            /* América blue (navy) */
+}
+
+/* Footer */
+.footer {
+  background-color: #002D62; /* América blue (navy) */
+  color: #fff;               /* White text */
+  padding: 20px 0;
+}
+
+/* Cards */
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Navbar links */
+.nav-link {
+  color: #002D62; /* América blue (navy) */
+  font-weight: 500;
+}
+
+.nav-link.active {
+  text-decoration: underline;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #002D62; /* América blue (navy) */
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #001a40; /* Darker navy (hover effect) */
+}
+
+html, body {
+  height: 100%; 
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
